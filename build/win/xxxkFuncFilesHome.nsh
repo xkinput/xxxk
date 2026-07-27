@@ -158,6 +158,7 @@ Function xxxkSubFuncFilesInCurrentHome
 
     SetOutPath "$xxxkVarHomeDir\skin"
     File "${XXXK_DIR_HOME}\skin\DarkYellow.zip"
+    File "${XXXK_DIR_HOME}\skin\Default5-SVG-x64.zip"
 
     SetOutPath "$xxxkVarHomeDir\tools"
     File "${XXXK_DIR_HOME}\tools\yong-config.bat"

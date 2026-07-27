@@ -1,8 +1,8 @@
 # 声明常量
 !define XXXK_NAME_CN "小小星空"
 !define XXXK_NAME_EN "xxxk"
-!define XXXK_VER "2.1.1.0"
-!define XXXK_VER_DATE "20260628"
+!define XXXK_VER "2.1.2.0"
+!define XXXK_VER_DATE "20261129"
 !define XXXK_URL_HOME "https://xxxk.input.press"
 !define XXXK_URL_DOWNLOAD "httpS://xxxk.ysepan.com"
 !define XXXK_REG_ROOT "HKLM"
