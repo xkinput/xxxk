@@ -2456,6 +2456,7 @@ bjdhv 布袋
 bjdhvi 不接电话
 bjdhvu 不待
 bjdj 不读
+bjdja 边际递减
 bjdji 步进电机
 bjdjv 不独
 bjdjvo 不计代价
@@ -5060,6 +5061,7 @@ bqfo 辩证法
 bqfq 不情之请
 bqfu 版权方
 bqg 不奇怪
+bqgu 笔趣阁
 bqgv 不粘锅
 bqgy 薄情寡义
 bqgyv 毕其功于一役
@@ -5663,6 +5665,7 @@ btqn 抱团取暖
 btqy 宝塔镇河妖
 btr 不同人
 btrl 暴跳如雷
+btro 扁桃仁
 btrq 不通人情
 btry 不太容易
 bts 被投诉
@@ -5793,6 +5796,7 @@ bwfb 被追
 bwfe 背着
 bwff 背反
 bwfh 被摘
+bwfhi 背债
 bwfhu 兵车之会
 bwfhv 不舞之鹤
 bwfj 背负
@@ -6026,6 +6030,7 @@ bwqfu 备战
 bwqfuo 博闻强识
 bwqg 悲情
 bwqh 被摘
+bwqhi 背债
 bwqi 保卫战
 bwqii 把握住
 bwqiio 保持着
@@ -7465,6 +7470,7 @@ ceyl 测试用例
 ceys 侧压
 ceyw 测孕
 ceyy 侧泳
+cezh 侧载
 cezj 厕足
 cezk 册子
 cezl 侧坐
@@ -7695,6 +7701,7 @@ cfzk 蚕子
 cfzl 参佐
 cfzs 参杂
 cfzw 残贼
+cfzy 财富自由
 cfzz 惨遭
 cgb 村干部
 cgba 测光表
@@ -9419,6 +9426,7 @@ cwzh 存在
 cwzj 村组
 cwzk 村子
 cwzq 从我做起
+cwzy 财务自由
 cxbq 此消彼长
 cxd 才晓得
 cxdd 从小到大
@@ -10203,6 +10211,7 @@ dcbl 调拨
 dcbz 碉堡
 dcbza 屌爆
 dcbzi 掉包
+dcbzio 掉宝
 dcbzo 调包
 dcc 低层次
 dcce 调测
@@ -10221,6 +10230,7 @@ dcdj 调度
 dcdk 掉地
 dcdm 掉电
 dcdp 调档
+dcdpi 掉档
 dcdr 吊灯
 dcds 吊打
 dcdt 掉段
@@ -10401,6 +10411,7 @@ dcwmi 掉床
 dcwmo 吊窗
 dcwn 吊文
 dcwp 调往
+dcwpi 掉网
 dcws 调查
 dcwt 钓船
 dcww 调为
@@ -10536,6 +10547,7 @@ ddds 都打
 dddso 跌打
 dddsv 豆大
 dddu 多得多
+ddduu 等等党
 dddv 大大的
 dddvu 大得多
 dddw 都得
@@ -11926,6 +11938,7 @@ dghw 订婚
 dghz 订好
 dghzo 定好
 dghzv 顶好
+dghzvo 顶号
 dgj 胆固醇
 dgjb 定金
 dgjbi 盯紧
@@ -12610,6 +12623,7 @@ djdl 大吉大利
 djdm 读点
 djdma 赌点
 djdmo 度电
+djdmv 毒点
 djdn 大吵大闹
 djdp 读档
 djdq 大江东去
@@ -12690,6 +12704,7 @@ djgla 渡过
 djglo 读过
 djglv 大驾光临
 djgn 独根
+djgo 单晶硅
 djgw 赌棍
 djgwo 读给
 djgx 大家闺秀
@@ -13425,6 +13440,7 @@ dkxso 底下
 dkxu 笛卡尔
 dkxw 迪浔
 dkxy 弟兄
+dkxyi 低胸
 dkxz 迪奥
 dky 都可以
 dkyb 低音
@@ -14248,6 +14264,7 @@ dmxv 大模型
 dmxvi 大冒险
 dmxvu 动脉血
 dmxw 电讯
+dmxx 电箱
 dmy 都没有
 dmyb 电音
 dmyd 电邮
@@ -16313,6 +16330,7 @@ dxgw 大喜过望
 dxh 都喜欢
 dxhf 大而化之
 dxhi 低消耗
+dxho 灯下黑
 dxhu 冬奥会
 dxj 大学城
 dxjd 第二季度
@@ -17111,6 +17129,7 @@ dzmh 倒卖
 dzmj 盗墓
 dzmk 稻米
 dzml 倒模
+dzmla 刀模
 dzmm 刀面
 dzmn 道门
 dzmp 倒忙
@@ -18405,6 +18424,7 @@ edzh 守在
 edzha 收载
 edzhav 收在
 edzhu 受灾
+edzi 史迪仔
 edzj 手足
 edzja 收租
 edzju 受阻
@@ -18588,6 +18608,7 @@ eeke 社科
 eekk 时时刻刻
 eeko 说说看
 eekoo 数数看
+eekp 社康
 eeky 社恐
 eekyu 射孔
 eel 杀伤力
@@ -19983,6 +20004,7 @@ ejlkao 疏离
 ejlki 竖立
 ejlko 数理
 ejlkoi 数里
+ejlku 鼠李
 ejlkv 树立
 ejlkvv 输理
 ejll 数落
@@ -20224,6 +20246,7 @@ ejxl 书序
 ejxlo 熟极而流
 ejxlu 生产效率
 ejxm 竖线
+ejxmo 市井小民
 ejxmu 身家性命
 ejxo 神经性
 ejxoo 时间性
@@ -20705,6 +20728,7 @@ ekjmo 时间
 ekjmoa 施建
 ekjmoa 视奸
 ekjmoi 是件
+ekjmov 嗜碱
 ekjmu 十件
 ekjmuv 失检
 ekjmv 事件
@@ -20965,6 +20989,7 @@ ekr 是可忍
 ekrb 石蕊
 ekrd 食肉
 ekre 湿热
+ekreo 嗜热
 ekrf 释然
 ekrfi 使然
 ekrj 驶入
@@ -21003,6 +21028,7 @@ eksk 十四
 ekski 誓死
 ekst 失算
 eksto 试算
+ekstov 嗜酸
 ekstv 石蒜
 eksw 石笋
 eksy 试送
@@ -21314,6 +21340,7 @@ elero 时冷时热
 eles 说啥
 elew 说谁
 elf 胜利者
+elfa 双立方
 elfb 神来之笔
 elfd 朔州
 elfe 说着
@@ -21427,6 +21454,7 @@ elt 水龙头
 elts 说他
 eltso 说她
 eltt 生灵涂炭
+eltu 鼠李糖
 elty 说通
 eltya 水来土掩
 elw 世另我
@@ -22099,6 +22127,7 @@ enqf 伸展
 enqg 申请
 enqga 深情
 enqgo 神情
+enqgu 身轻
 enqh 神阙
 enqj 神主
 enqk 神奇
@@ -22945,6 +22974,7 @@ erdfuo 生单
 erdg 升顶
 erdgu 生日蛋糕
 erdh 声带
+erdha 圣代
 erdj 牲犊
 erdk 胜地
 erdka 圣地
@@ -24045,6 +24075,7 @@ exfg 首席执行官
 exfh 双寨
 exfi 手续费
 exfj 双氟
+exfja 双辅
 exfju 十二指肠
 exfk 爽直
 exfm 善恶分明
@@ -24129,6 +24160,7 @@ exlc 双料
 exld 双列
 exlda 双楼
 exle 赏心乐事
+exlev 爽了
 exlg 双菱
 exlh 说心里话
 exlj 双路
@@ -24162,6 +24194,7 @@ exmz 双猫
 exn 时限内
 exnc 霜鸟
 exng 伤心难过
+exnh 双奶
 exp 试销品
 expb 双拼
 expbu 身心疲惫
@@ -24235,6 +24268,7 @@ exwx 蛇蝎为心
 exwy 双重
 exwz 少安毋躁
 exx 时效性
+exxa 双线性
 exxb 双薪
 exxc 双效
 exxd 双鞋
@@ -24456,6 +24490,7 @@ eyxu 适应性
 eyxuo 受影响
 eyxuu 适用性
 eyxv 事业心
+eyxw 商业行为
 eyxx 实用新型
 eyy 适用于
 eyya 收银员
@@ -27060,7 +27095,7 @@ fjgd 复购
 fjge 副歌
 fjgea 赋格
 fjgei 付个
-fjgeov 富哥
+fjgeo 富哥
 fjgeu 斧蛤
 fjgf 复感
 fjgh 覆盖
@@ -28702,6 +28737,7 @@ fljr 琢成
 fljs 佛家
 flju 分理处
 fljuo 重量级
+fljw 质量检查
 fljx 法律程序
 fljz 泛滥成灾
 flk 法兰克
@@ -29851,8 +29887,9 @@ fpth 防台
 fptho 方太
 fptj 放图
 fptl 防脱
-fptp 方糖
+fptp 放糖
 fptpa 防烫
+fptpo 方糖
 fpts 放他
 fptz 防套
 fpw 招聘网
@@ -31328,6 +31365,7 @@ ftxb 专心
 ftxc 转销
 ftxd 撰写
 ftxda 赚些
+ftxdv 转写
 ftxf 专案
 ftxg 转型
 ftxgv 转醒
@@ -31819,6 +31857,7 @@ fwzli 非我族类
 fwzlo 房屋租赁
 fwzp 肺脏
 fwzs 废杂
+fwzv 转文字
 fwzw 飞贼
 fwzz 肥皂
 fxb 发行版
@@ -31856,7 +31895,8 @@ fxdg 装订
 fxdgo 壮丁
 fxdgu 翻箱倒柜
 fxdh 装袋
-fxdi 中心点
+fxdi 置信度
+fxdio 中心点
 fxdl 扎西德勒
 fxdm 装点
 fxdo 这儿的
@@ -33165,6 +33205,7 @@ fznh 找虐
 fznhi 招奈
 fznk 找你
 fzns 找那
+fznsi 招纳
 fznx 发自内心
 fzp 肥皂泡
 fzpb 招聘
@@ -34597,6 +34638,7 @@ gfgs 尴尬
 gfgsu 股份公司
 gfgt 感官
 gfgta 敢管
+gfgv 丐中丐
 gfgx 感光
 gfgy 赶工
 gfgyi 国防工业
@@ -35487,6 +35529,7 @@ gjfev 顾着
 gjff 孤帆
 gjffv 过程之中
 gjfh 古宅
+gjfi 国际服
 gjfj 辜负
 gjfja 姑父
 gjfjv 过江之鲫
@@ -36147,6 +36190,7 @@ gljb 裹紧
 gljbv 过紧
 gljc 国脚
 gljci 果胶
+gljcio 国窖
 gljciu 国教
 gljd 过节
 gljdi 国界
@@ -36494,6 +36538,7 @@ gmew 广顺
 gmex 伽马射线
 gmf 革命者
 gmfb 光锥
+gmfbi 光追
 gmfd 广州
 gmfdi 光轴
 gmfe 感冒发烧
@@ -36601,6 +36646,7 @@ gmnh 光鼐
 gmnm 光年
 gmnr 光能
 gmns 广纳
+gmnz 光脑
 gmp 擀面皮
 gmpf 光盘
 gmpg 光凭
@@ -39204,6 +39250,7 @@ gzffo 高反
 gzffv 工作方法
 gzfh 高斋
 gzfj 高夫
+gzfjo 高腐
 gzfju 告负
 gzfk 告知
 gzfko 高质
@@ -40097,6 +40144,7 @@ hbyp 惠阳
 hbys 会呀
 hbyt 会员
 hbyu 很必要
+hbyuu 后鼻音
 hbyy 会用
 hbyya 汇编语言
 hbyyo 毫不犹豫
@@ -42030,6 +42078,7 @@ hjepa 沪上
 hjeq 糊刷
 hjeqv 互刷
 hjer 呼声
+hjev 槲寄生
 hjez 呼哨
 hjf 环境法
 hjfa 好处费
@@ -42423,6 +42472,7 @@ hkei 何况是
 hkeio 会客室
 hkel 海枯石烂
 hkf 黑咖啡
+hkfa 混口饭
 hkg 汇款给
 hkgs 航空公司
 hkh 合口呼
@@ -42718,8 +42768,9 @@ hlqh 或缺
 hlqj 货主
 hlqk 火气
 hlqka 活期
-hlqko 火器
+hlqko 火漆
 hlqkoa 火力全开
+hlqkoo 火器
 hlql 获取
 hlqm 活钱
 hlqmo 火钳
@@ -42853,6 +42904,7 @@ hmbp 皇榜
 hmbv 坏毛病
 hmbx 昏迷不醒
 hmbz 谎报
+hmbzu 皇堡
 hmbzv 黄暴
 hmc 花名册
 hmce 黄册
@@ -43019,6 +43071,7 @@ hmmz 黄毛
 hmn 画眉鸟
 hmnc 黄鸟
 hmnf 蝗蝻
+hmnk 黄泥
 hmnl 皇女
 hmnm 横眉怒目
 hmnmi 荒年
@@ -43592,6 +43645,7 @@ hqdki 花蒂
 hqdl 花朵
 hqdm 花店
 hqdmi 花点
+hqdp 滑档
 hqdr 华灯
 hqdri 花灯
 hqds 华大
@@ -45061,6 +45115,7 @@ hxbqv 互相帮助
 hxbt 和而不同
 hxbx 哈尔滨工业大学
 hxbz 谎报
+hxbzu 皇堡
 hxbzv 黄暴
 hxc 含羞草
 hxce 黄册
@@ -45174,6 +45229,7 @@ hxhxao 好啊好啊
 hxhxo 惶惶
 hxhy 好心好意
 hxhya 活学活用
+hxhyv 黄宏
 hxj 狠心肠
 hxjb 黄金
 hxjbi 华尔街日报
@@ -46105,6 +46161,7 @@ hzpz 号炮
 hzq 孩子气
 hzqc 好巧
 hzqe 好着
+hzqev 耗着
 hzqf 好战
 hzqg 豪情
 hzqh 豪宅
@@ -47374,7 +47431,8 @@ jctji 焦土
 jctk 交替
 jctku 胶体
 jctkuo 脚踢
-jctl 较妥
+jctl 交托
+jctlv 较妥
 jctm 叫天
 jctp 教堂
 jctpi 焦糖
@@ -50615,6 +50673,7 @@ jjzja 除阻
 jjzk 出自
 jjzka 出资
 jjzkao 出字
+jjzku 处子
 jjzkv 厨子
 jjzl 经济总量
 jjzla 经济增长率
@@ -50623,6 +50682,7 @@ jjzq 经济增长
 jjzt 荆棘载途
 jjzw 经济作物
 jjzy 积极作用
+jjzya 经济自由
 jkb 触控笔
 jkbc 季表
 jkbd 级别
@@ -52221,6 +52281,7 @@ jmhj 监护
 jmhl 间或
 jmhla 贱货
 jmhli 拣货
+jmhm 鉴黄
 jmhp 建行
 jmhq 简化
 jmhqa 建华
@@ -54129,7 +54190,7 @@ jrlxo 寄人篱下
 jrlxu 称量
 jrly 成龙
 jrlz 程老
-jrm 将人们
+jrm 家人们
 jrmf 盛满
 jrmg 成名
 jrmh 澄迈
@@ -54138,6 +54199,7 @@ jrmk 乘幂
 jrml 成魔
 jrmm 成绵
 jrmn 城门
+jrmo 将人们
 jrmr 承蒙
 jrmw 称美
 jrmy 居然没有
@@ -54503,6 +54565,7 @@ jshw 加黑
 jshwi 假婚
 jshz 加号
 jshza 加好
+jshzv 嘉豪
 jsj 计算机
 jsjb 加紧
 jsjba 加进
@@ -54653,6 +54716,7 @@ jsqma 加钱
 jsqmi 假钱
 jsqmv 夹钳
 jsqn 加震
+jsqo 决赛圈
 jsqp 家长
 jsqq 假球
 jsqr 家政
@@ -56266,6 +56330,7 @@ jzbzv 超薄
 jzc 就在此
 jzce 超册
 jzch 炒菜
+jzchv 超采
 jzck 就在此刻
 jzckv 超次
 jzcl 晁错
@@ -56351,6 +56416,7 @@ jzga 架子鼓
 jzgb 朝贵
 jzgd 超购
 jzgf 超感
+jzgh 晁盖
 jzgj 炒股
 jzgl 超过
 jzglo 炒锅
@@ -58177,6 +58243,7 @@ khtp 开膛
 khtt 开团
 khty 开通
 khwb 苦海无边
+khwbv 开槌
 khwe 开车
 khwf 开完
 khwh 开外
@@ -58701,6 +58768,7 @@ kme 开幕式
 kmeb 狂睡
 kmed 狂收
 kmef 矿山
+kmej 狂鼠
 kmek 矿石
 kmeko 旷世
 kmeo 昆明市
@@ -58761,12 +58829,14 @@ kmkj 狂哭
 kmkl 旷阔
 kmkm 框框
 kmkr 矿坑
+kmks 矿卡
 kmkx 框框
 kml 喀麦隆
 kmld 狂烈
 kmlf 狂澜
 kmlj 狂露
 kmlk 矿里
+kmll 矿骡
 kmlm 狂练
 kmlo 快没了
 kmlq 狂流
@@ -59243,6 +59313,8 @@ krwj 旷日持久
 krwk 吭哧
 krws 坑洼
 krx 可溶性
+krxc 看人下菜
+krxd 看人下菜碟
 krxh 口若悬河
 krxx 扣人心弦
 krxz 坑凹
@@ -59613,6 +59685,7 @@ kxbn 狂奔
 kxbo 跨性别
 kxbv 开香槟
 kxbw 狂被
+kxbwu 狂悖
 kxbz 狂暴
 kxc 空心菜
 kxck 况此
@@ -59626,6 +59699,7 @@ kxdev 可惜的是
 kxdevu 可笑的是
 kxdf 诳诞
 kxdg 框定
+kxdgu 狂顶
 kxdh 旷代
 kxdj 狂读
 kxdk 旷地
@@ -59724,7 +59798,7 @@ kxli 看笑了
 kxlj 狂露
 kxlk 矿里
 kxll 康熙来了
-kxllv 矿螺
+kxllv 矿骡
 kxlm 狂练
 kxlq 狂流
 kxls 狂拉
@@ -59770,6 +59844,7 @@ kxqt 矿泉
 kxqtu 狂犬
 kxr 苦心人
 kxre 狂热
+kxri 苦杏仁
 kxrk 旷日
 kxrn 狂人
 kxs 苦行僧
@@ -60084,6 +60159,7 @@ kywf 空碗
 kywj 空无
 kywk 空吃
 kywm 空床
+kywmo 空窗
 kywn 控温
 kywno 空文
 kywo 康有为
@@ -61283,6 +61359,7 @@ let 论述题
 letj 乐土
 letjv 历史条件
 letm 乐天
+letu 老鼠台
 lewe 炉石传说
 lewg 滥杀无辜
 lewh 历史文化
@@ -63442,6 +63519,7 @@ lltxa 勠力同心
 lltxai 流落他乡
 llw 兰陵王
 llwa 流量池
+llwb 落槌
 llwd 两肋插刀
 llwda 绫罗绸缎
 llwe 驴车
@@ -63881,6 +63959,7 @@ lmxb 连心
 lmxc 连笑
 lmxd 莲藕
 lmxdv 连写
+lmxdvi 连携
 lmxe 联俄
 lmxf 连按
 lmxg 脸形
@@ -64371,6 +64450,7 @@ lqqmv 两全其美
 lqqn 柳镇
 lqqp 六章
 lqqq 琉球
+lqqr 留证
 lqqt 流泉
 lqqv 李清照
 lqqy 来情去意
@@ -64646,6 +64726,7 @@ lryfo 冷艳
 lryg 冷硬
 lryh 冷月
 lryhi 令人遗憾
+lryhu 老人与海
 lryk 冷意
 lryl 冷遇
 lrylo 冷雨
@@ -65354,6 +65435,7 @@ lwl 烂尾楼
 lwlc 镭疗
 lwld 论列
 lwldo 羸劣
+lwldv 历朝历代
 lwle 累了
 lwlg 蕾铃
 lwli 里外里
@@ -65413,6 +65495,7 @@ lwqro 论争
 lwqt 抡拳
 lwqw 类群
 lwqx 垒墙
+lwrd 勒肉
 lwrf 冷嘲热讽
 lwrj 沦入
 lwrk 雷日
@@ -68857,6 +68940,7 @@ mlhwii 茉莉花茶
 mlhx 莫慌
 mlj 名利场
 mlja 马六甲
+mljb 摸金
 mljc 魔教
 mljd 摩羯
 mljdo 魔界
@@ -70332,6 +70416,7 @@ msxn 马恩
 msxq 马修
 msxs 马下
 msxt 码选
+msxw 妈诶
 msxy 马熊
 msyb 马殷
 msyd 麻油
@@ -72366,7 +72451,6 @@ nhjkv 奈基
 nhjl 奶咀
 nhjm 乃见
 nhjmv 耐碱
-nhjo 粘合剂
 nhjq 耐久
 nhjz 耐潮
 nhk 拿回扣
@@ -73450,6 +73534,7 @@ nqbp 牛蒡
 nqbq 南征北战
 nqbqa 怒其不争
 nqbs 牛吧
+nqbz 牛堡
 nqd 脑震荡
 nqdd 牛痘
 nqde 扭得
@@ -73457,6 +73542,7 @@ nqdf 牛蛋
 nqdh 纽带
 nqdi 你确定
 nqdj 牛犊
+nqdju 牛肚
 nqdl 能者多劳
 nqds 扭打
 nqdsu 牛大
@@ -73486,6 +73572,7 @@ nqgq 能征惯战
 nqgr 牛耕
 nqgt 牛倌
 nqh 年轻化
+nqhe 牛河
 nqhm 牛黄
 nqhp 鸟枪换炮
 nqhx 牛黄
@@ -73944,6 +74031,7 @@ nstd 拿铁
 nstda 那头
 nstf 纳坦
 nsth 那台
+nstho 哪台
 nstm 那天
 nstmo 哪天
 nstr 那疼
@@ -73954,6 +74042,7 @@ nstz 那套
 nsw 哪位
 nswe 那车
 nswf 那晚
+nswfi 拿完
 nswh 你死我活
 nswl 那我
 nswn 拿稳
@@ -75194,6 +75283,7 @@ pdxb 剖心
 pdxk 剖析
 pdxq 浦东新区
 pdxs 撇下
+pdxv 配电箱
 pdxx 瞥向
 pdy 拍电影
 pdyd 撇油
@@ -78193,6 +78283,7 @@ qbyhi 振臂一呼
 qbyk 亲谊
 qbyl 勤于
 qbyn 祛病延年
+qbyo 前鼻音
 qbyp 沁阳
 qbyt 亲缘
 qbyv 区别于
@@ -78390,6 +78481,7 @@ qctk 桥体
 qctl 桥托
 qcts 瞧他
 qctt 侨团
+qcwb 敲槌
 qcwc 千错万错
 qcwf 敲完
 qcwfo 敲碗
@@ -80393,6 +80485,7 @@ qhrp 却让
 qhrr 却仍
 qhrx 震撼人心
 qhs 赭黄色
+qhse 缺色
 qhsj 斋宿
 qhsq 秋后算账
 qhsr 斋僧
@@ -83845,6 +83938,7 @@ qrfy 郑重
 qrfyv 正中
 qrfz 征兆
 qrfzo 证照
+qrfzu 征召
 qrfzv 正着
 qrg 主人公
 qrgb 正规
@@ -84887,6 +84981,7 @@ qxbw 抢背
 qxbz 强暴
 qxbza 驱邪避灾
 qxbzo 襁褓
+qxch 抢菜
 qxck 枪刺
 qxcl 抢错
 qxd 亲爱的
@@ -91419,6 +91514,7 @@ tbdlv 天崩地裂
 tbdm 退点
 tbdo 听不到
 tbdp 退党
+tbdpa 退档
 tbdt 推断
 tbdtu 腿短
 tbdu 逃不掉
@@ -96854,6 +96950,7 @@ tzzl 套作
 tzzw 讨贼
 wbb 吃不饱
 wbbb 歪比巴卜
+wbbf 槌板
 wbbg 炊饼
 wbbk 吹逼
 wbbm 吹遍
@@ -97580,6 +97677,7 @@ weqfv 车展
 weqg 车情
 weqj 车主
 weqk 车漆
+weqki 扯起
 weqkv 车企
 weqkva 车骑
 weql 车渠
@@ -97614,6 +97712,7 @@ weth 车胎
 wetj 卫生条件
 wetk 车体
 wetm 车钿
+weto 文生图
 wew 微生物
 wewe 车车
 wewf 撤完
@@ -98160,6 +98259,8 @@ wgfd 五谷丰登
 wgfe 揣着
 wgfl 揣琢
 wgfo 吃干饭
+wgfoo 晚高峰
+wgfu 午高峰
 wgfw 踹飞
 wgfx 温故知新
 wgg 忘光光
@@ -98358,6 +98459,7 @@ whhqu 外化
 whht 外患
 whhtu 外环
 whhu 臭烘烘
+whhuu 我很好
 whhx 外皇
 whhz 外号
 whhzu 外耗
@@ -98745,6 +98847,7 @@ wjfeui 物价指数
 wjfev 武者
 wjff 午饭
 wjffv 无反
+wjfh 无债
 wjfj 武夫
 wjfji 持久之计
 wjfju 刎颈之交
@@ -98906,6 +99009,7 @@ wjjt 五卷
 wjju 物价局
 wjjuo 外交家
 wjjv 五角场
+wjjvo 超产奖
 wjjw 无菌
 wjjwv 无春
 wjjx 误将
@@ -99068,6 +99172,7 @@ wjqev 武者
 wjqg 无情
 wjqgv 五清
 wjqh 无缺
+wjqhv 无债
 wjqi 持久战
 wjqj 无助
 wjqja 屋主
@@ -103124,6 +103229,7 @@ wyqqu 乌烟瘴气
 wyqr 重整
 wyqt 冲拳
 wyqu 朝阳区
+wyqv 超忆症
 wyqw 虫群
 wyr 持有人
 wyrb 崇瑞
@@ -103172,6 +103278,7 @@ wywk 充斥
 wywkv 无依无靠
 wywl 无忧无虑
 wywm 未雨绸缪
+wywmu 彻夜未眠
 wywn 重温
 wywni 崇文
 wywo 文言文
@@ -103392,6 +103499,7 @@ wzhf 朝韩
 wzhj 超乎
 wzhja 巢湖
 wzhl 超火
+wzhlo 炒货
 wzhm 超黄
 wzhq 超花
 wzhqv 超话
@@ -103583,6 +103691,7 @@ wzwsa 潮差
 wzwt 超串
 wzww 潮位
 wzwwv 超位
+wzwwvu 超微
 wzwx 超创
 wzwy 超虫
 wzwz 吵吵
@@ -106492,6 +106601,7 @@ xgsji 悬挂缩进
 xgsjv 形塑
 xgsk 形似
 xgsl 行所
+xgso 安格斯
 xgss 姓撒
 xgsy 惺忪
 xgsz 腥臊
@@ -107145,6 +107255,7 @@ xhtsu 爱她
 xhtt 雪团
 xhty 血统
 xhtyo 哀痛
+xhtyoo 学童
 xhtz 艾涛
 xhtzv 雪桃
 xhw 小黑屋
@@ -107815,6 +107926,7 @@ xkce 西侧
 xkcf 西餐
 xkch 洗菜
 xkchi 信口雌黄
+xkcho 惜才
 xkck 系辞
 xkcl 细锉
 xkcs 洗擦
@@ -108616,6 +108728,7 @@ xlqo 学龄前
 xlqp 虚张
 xlqpo 序章
 xlqq 需求
+xlqu 奥乐齐
 xlqw 按劳取酬
 xlqx 心理障碍
 xlqy 享乐主义
@@ -109095,6 +109208,7 @@ xmq 荨麻疹
 xmqb 先秦
 xmqc 纤巧
 xmqd 先切
+xmqdu 鲜切
 xmqe 闲着
 xmqei 贤者
 xmqeu 衔着
@@ -109619,6 +109733,7 @@ xqky 而且可以
 xql 想起来
 xqld 绣楼
 xqldo 辛勤劳动
+xqle 修了
 xqlf 锈烂
 xqlg 秀岭
 xqlh 修来
@@ -109675,6 +109790,7 @@ xqq 行政区
 xqqc 修桥
 xqqd 羞怯
 xqqe 绣着
+xqqei 修者
 xqqf 休战
 xqqg 行政主管
 xqqh 行政区划
@@ -109724,6 +109840,7 @@ xqtf 嗅探
 xqtg 休庭
 xqtgo 显著提高
 xqth 羞态
+xqti 瞎折腾
 xqtj 修图
 xqto 安全套
 xqty 袖筒
@@ -110049,6 +110166,7 @@ xsgtv 下关
 xsgw 黠棍
 xsgx 霞光
 xsgxa 阿光
+xsgxi 瞎逛
 xsgy 阿公
 xsgyv 下工
 xsgz 瞎搞
@@ -112130,6 +112248,7 @@ xzbku 奥比
 xzbl 奥博
 xzbo 心脏病
 xzbw 澳北
+xzbwv 坳背
 xzbz 敖包
 xzc 二字词
 xzcp 敖仓
@@ -113538,6 +113657,7 @@ ydsea 缘定三生
 ydseo 忧色
 ydsf 右三
 ydsj 约定俗成
+ydsja 油酥
 ydsji 由苏
 ydsk 犹似
 ydska 游丝
@@ -114483,6 +114603,7 @@ yffkuu 腌制
 yffkv 焉知
 yffl 眼拙
 yffm 眼妆
+yffmo 彦庄
 yffmv 盐庄
 yffn 盐分
 yffp 严防
@@ -117604,6 +117725,7 @@ yllwuv 鱼雷
 yllx 雨量
 yllxi 余量
 yllxio 余粮
+yllxv 瑜亮
 ylly 鱼龙
 yllyo 裕隆
 yllyv 玉龙
@@ -118219,6 +118341,7 @@ ypgq 以偏概全
 ypgr 羊羹
 ypgt 洋馆
 ypgta 阳关
+ypgv 压迫感
 ypgx 阳光
 ypgxi 仰光
 ypgxv 杨光
@@ -118883,7 +119006,8 @@ ysmb 压敏
 ysmc 鸭苗
 ysmf 压蔓
 ysmg 雅名
-ysmj 崖墓
+ysmj 亚目
+ysmji 崖墓
 ysmk 哑谜
 ysml 压模
 ysmm 轧棉
@@ -119928,6 +120052,7 @@ yxjvo 医学界
 yxjvoi 元宵节
 yxjvoo 医学家
 yxjx 元凶巨恶
+yxk 游戏卡
 yxkj 有隙可乘
 yxkw 有案可查
 yxky 也许可以
@@ -121897,6 +122022,7 @@ zfq 总方针
 zfqa 组织者
 zfqd 暂且
 zfqe 咱这
+zfqei 攒着
 zfqh 暂缺
 zfqj 赞助
 zfqjv 暂住
@@ -121977,6 +122103,7 @@ zgf 最高分
 zgfa 子供番
 zgfo 最高峰
 zgfoi 曾国藩
+zgfoo 早高峰
 zgfu 自供状
 zgfy 自告奋勇
 zgfyo 最高法院
