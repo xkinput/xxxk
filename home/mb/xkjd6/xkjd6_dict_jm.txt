@@ -83,7 +83,7 @@ hm 还没
 hzmsa 好吗？
 i 上
 i 打
-i 龵
+i 
 i 人
 i 丨
 i 亅
@@ -216,7 +216,7 @@ vaua 旡
 vavviv 疌
 viaiiv 覀
 vii 艹
-viiv 龷
+viiv 
 viv 扌
 vo 土
 vo 士
@@ -224,7 +224,7 @@ voiavi 畐
 vu 𠂇
 vu 丆
 vui 廾
-vviv 龶
+vviv 
 vvvuo 𡗗
 w 玩
 wc 为此
